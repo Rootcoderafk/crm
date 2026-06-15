@@ -1,0 +1,110 @@
+body {
+    font-family: 'League Spartan', sans-serif;
+}
+
+/* Hide scrollbar for cleaner UI in kanban/chat */
+.no-scrollbar::-webkit-scrollbar {
+    display: none;
+}
+
+.no-scrollbar {
+    -ms-overflow-style: none;
+    /* IE and Edge */
+    scrollbar-width: none;
+    /* Firefox */
+}
+
+/* Custom styled scrollbar for pipeline board and lists */
+.custom-scrollbar::-webkit-scrollbar {
+    width: 6px;
+    height: 6px;
+}
+
+.custom-scrollbar::-webkit-scrollbar-track {
+    background: #f1f5f9;
+    border-radius: 3px;
+}
+
+.custom-scrollbar::-webkit-scrollbar-thumb {
+    background: #cbd5e1;
+    border-radius: 3px;
+}
+
+.custom-scrollbar::-webkit-scrollbar-thumb:hover {
+    background: #94a3b8;
+}
+
+.custom-scrollbar {
+    scrollbar-width: thin;
+    /* Firefox */
+    scrollbar-color: #cbd5e1 #f1f5f9;
+    /* Firefox */
+}
+
+/* Primary button styling - dark text on yellow for contrast */
+.btn-primary {
+    background-color: #FFF02E;
+    color: #1a1a1a;
+    font-weight: 600;
+}
+
+.btn-primary:hover {
+    background-color: #e6d829;
+}
+
+/* Ringing animation for notification bell */
+@keyframes ring {
+    0% {
+        transform: rotate(0);
+    }
+
+    5% {
+        transform: rotate(25deg);
+    }
+
+    10% {
+        transform: rotate(-25deg);
+    }
+
+    15% {
+        transform: rotate(20deg);
+    }
+
+    20% {
+        transform: rotate(-20deg);
+    }
+
+    25% {
+        transform: rotate(15deg);
+    }
+
+    30% {
+        transform: rotate(-15deg);
+    }
+
+    35% {
+        transform: rotate(10deg);
+    }
+
+    40% {
+        transform: rotate(-10deg);
+    }
+
+    45% {
+        transform: rotate(5deg);
+    }
+
+    50% {
+        transform: rotate(0);
+    }
+
+    100% {
+        transform: rotate(0);
+    }
+}
+
+.animate-ring {
+    animation: ring 3s ease infinite;
+    transform-origin: center top;
+    display: inline-block;
+}
